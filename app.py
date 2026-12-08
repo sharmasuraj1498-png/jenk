@@ -7,8 +7,12 @@ def home():
     return """
     <h1>Welcome to My To-Do App surai  is op </h1>
     <p>Deployed using Jenkins CI/CD</p>
-    <p>Version 1.0</p>
+    <p>Version 2.0</p>
     """
+
+@app.route("/health")
+def health():
+    return "OK", 200
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=8000)
